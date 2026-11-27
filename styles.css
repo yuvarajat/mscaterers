@@ -278,7 +278,31 @@ h3 { font-size: clamp(1.5rem, 2.25vw, 2rem); line-height: 1.09; }
 
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem 2rem; padding-block: 1.5rem 2rem; padding-inline-end: 3.7rem; }
-.footer-links { display: flex; gap: .6rem 1.2rem; flex-wrap: wrap; font-size: .91rem; }
+.footer-links { display: flex; gap: .5rem; flex-wrap: wrap; }
+
+.footer-links a {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--white);
+}
+
+.footer-links a:hover { color: var(--rust); border-color: currentColor; }
+
+.footer-links svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.footer-credit { flex-basis: 100%; font-size: .85rem; }
 
 .whatsapp-float {
   position: fixed;
